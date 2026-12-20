@@ -1,0 +1,9 @@
+[package]
+name = "afterdock"
+version = "0.0.1"
+edition = "2021"
+description = "AfterDock: a Window Maker style dock for dockapps, for plain X11 and XWayland"
+license = "GPL-3.0-or-later"
+
+[dependencies]
+x11rb = { version = "0.13" }
